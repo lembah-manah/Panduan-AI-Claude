@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framework GCAO — AIpreneur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">AIpreneur <small>/ resource hub</small></a>
+  <nav class="nav">
+    <a href="index.html">Mulai</a>
+    <a href="transkrip-panduan-claude.html">Panduan Claude</a>
+    <a href="gcao-framework.html" aria-current="page">Framework GCAO</a>
+    <a href="template-custom-instruction.html">Template Instruksi</a>
+  </nav>
+</header>
+
+<main>
+  <p class="eyebrow">02 · Modul Prompting</p>
+  <h1>GCAO Framework</h1>
+  <p class="hint">Cara ngomong ke AI yang beneran kerja · AIpreneur · Freddie Kashawan</p>
+
+  <div class="prose">
+    <p>Kebanyakan orang yang baru mulai pakai AI cepat kecewa — hasilnya generik, kurang relevan, terasa buang waktu. Masalahnya jarang ada di model AI-nya. Masalahnya ada di cara bertanya. Kalau cara ngobrol ke Claude masih sama seperti kebanyakan orang lain, hasil yang didapat juga akan sama seperti kebanyakan orang lain: standar dan mudah dilupakan.</p>
+
+    <h2>Kenapa prompt asal-asalan menghasilkan jawaban asal-asalan</h2>
+    <p>Claude itu model yang sangat mumpuni, tapi kualitas jawabannya bergantung langsung pada kualitas informasi yang diberikan. Makin banyak konteks dan makin spesifik instruksinya, makin tajam hasilnya.</p>
+
+    <p>Contoh prompt yang paling umum dan paling sering bikin kecewa:</p>
+    <div class="prompt bad">"Bagaimana cara saya viral di media sosial?"</div>
+    <p>Prompt seperti ini biasanya cuma menghasilkan saran umum — bikin konten yang layak dibagikan, ikuti tren, posting konsisten, pakai hashtag. Semuanya benar secara teori, tapi tidak menyentuh situasi spesifik siapa pun. Pengguna jadi harus menghabiskan waktu sendiri untuk menerjemahkannya ke bisnis dan audiensnya.</p>
+
+    <p>Ini terjadi karena AI tidak bisa membaca pikiran. Begitu konteks kosong, AI mengisi kekosongan itu dengan asumsi paling umum:</p>
+    <ul>
+      <li><strong>Tidak ada tujuan spesifik</strong> — AI tidak tahu targetnya apa: leads, followers, atau brand awareness.</li>
+      <li><strong>Tidak ada konteks bisnis</strong> — AI tidak tahu siapa penggunanya, bisnisnya apa, audiensnya siapa, atau platform mana yang dipakai.</li>
+      <li><strong>Tidak ada format output</strong> — AI bebas menjawab dengan format apa saja, dan biasanya memilih yang paling panjang dan paling generik.</li>
+    </ul>
+
+    <h2>Empat elemen framework GCAO</h2>
+    <p>GCAO memastikan setiap prompt membawa semua informasi yang dibutuhkan Claude untuk menjawab secara relevan dan langsung bisa dieksekusi — tanpa Claude perlu menebak-nebak.</p>
+
+    <div class="gcao-grid">
+      <div class="gcao-card g">
+        <span class="letter">G</span>
+        <h4>Goal</h4>
+        <p>Tujuan spesifik yang mau dicapai — bukan sekadar "hasil bagus", tapi hasil apa, untuk siapa, dalam situasi apa.</p>
+      </div>
+      <div class="gcao-card c">
+        <span class="letter">C</span>
+        <h4>Context</h4>
+        <p>Latar belakang: siapa penggunanya, bisnis dan platform apa, sudah coba apa yang belum berhasil.</p>
+      </div>
+      <div class="gcao-card a">
+        <span class="letter">A</span>
+        <h4>Action</h4>
+        <p>Instruksi eksplisit — identifikasi, buat, analisis, atau bandingkan apa, secara konkret.</p>
+      </div>
+      <div class="gcao-card o">
+        <span class="letter">O</span>
+        <h4>Output</h4>
+        <p>Format yang diinginkan: berapa poin, daftar atau paragraf, batasan apa, dan apa yang tidak perlu dimasukkan.</p>
+      </div>
+    </div>
+
+    <p>Begitu keempat elemen ini terisi, Claude tidak perlu berasumsi. Ia tahu persis untuk siapa, dalam konteks apa, dan dalam format seperti apa jawabannya harus dibentuk — hasilnya bisa langsung dipakai, bukan draft mentah yang masih perlu diproses ulang.</p>
+
+    <h2>Perbandingan langsung: topik yang sama, dua cara bertanya</h2>
+    <p>Berikut perbedaan nyata antara prompt biasa dan prompt GCAO untuk topik yang sama: cara viral di media sosial.</p>
+
+    <div class="compare">
+      <div>
+        <h3>Cara lama</h3>
+        <div class="prompt bad">"Bagaimana cara saya viral di media sosial?"</div>
+        <p class="hint">Hasil: saran umum soal bikin konten yang relatable, ikut tren, pakai hashtag — masih perlu diterjemahkan sendiri ke situasi masing-masing.</p>
+      </div>
+      <div>
+        <h3>Cara GCAO</h3>
+        <div class="prompt good"><span class="tag-label">Goal:</span> Menarik perhatian pemilik bisnis kecil yang sudah profit tapi kewalahan menjalankan semuanya sendiri — bukan sekadar terkenal.
+<span class="tag-label">Context:</span> Bisnis coaching dengan omzet menengah, aktif posting di Instagram &amp; LinkedIn, engagement ada tapi generik, waktu terbatas untuk bikin konten.
+<span class="tag-label">Action:</span> Identifikasi jenis konten yang menarik buyer (bukan sekadar followers) untuk bisnis berbasis jasa, sekaligus alasan kenapa jenis konten itu bekerja berbeda.
+<span class="tag-label">Output:</span> Tiga angle konten, masing-masing dengan satu kalimat alasan kenapa bisa menarik buyer — tanpa saran generik soal konsistensi atau hashtag.</div>
+        <p class="hint">Hasil: tiga angle konten spesifik dan siap eksekusi, lengkap dengan alasan strategisnya.</p>
+      </div>
+    </div>
+
+    <h2>Jangan berhenti di satu prompt</h2>
+    <p>Yang membedakan pengguna AI biasa dari yang efektif adalah kebiasaan iterasi — setelah dapat jawaban pertama, drill down lebih dalam, bukan langsung berhenti.</p>
+    <ol>
+      <li><strong>Evaluasi jawaban pertama</strong> — tentukan bagian mana yang paling kuat dan mana yang masih perlu dikembangkan.</li>
+      <li><strong>Drill down ke bagian terbaik</strong> — minta lebih banyak variasi dari elemen yang paling relevan.</li>
+      <li><strong>Tambahkan konteks baru</strong> — kalau ada detail penting yang terlewat, masukkan; Claude akan menyesuaikan.</li>
+      <li><strong>Terus sampai puas</strong> — tidak ada batas berapa kali boleh iterasi sampai hasilnya benar-benar pas.</li>
+    </ol>
+
+    <p>Contoh pertanyaan lanjutan yang biasa dipakai untuk drill down:</p>
+    <div class="prompt good">→ Dari 3 angle tadi, kasih 6 variasi tambahan dari angle nomor 2.
+→ Ubah angle nomor 1 supaya lebih cocok untuk LinkedIn, bukan Instagram.
+→ Buatkan hook untuk angle nomor 3 dalam satu kalimat.
+→ Bagaimana cara mengukur apakah konten dengan angle ini berhasil menarik buyer?</div>
+
+    <h2>Template GCAO siap pakai</h2>
+    <p>Isi bagian kosong sesuai situasi, hapus yang tidak relevan, lalu kirim ke Claude:</p>
+    <div class="prompt good">Goal: [Tujuan spesifik — hasil apa, untuk siapa, dalam konteks apa.]
+Context: [Siapa lo, bisnis apa, platform apa, kondisi spesifik apa, sudah coba apa yang belum berhasil.]
+Action: [Instruksi eksplisit — identifikasi / buat / analisis / bandingkan apa.]
+Output: [Format yang diinginkan — jumlah poin, daftar atau paragraf, batasan, apa yang tidak perlu dimasukkan.]</div>
+
+    <div class="callout">AI yang bagus saja tidak cukup — dibutuhkan juga cara bertanya yang bagus. GCAO adalah standar minimum: kalau salah satu elemen hilang, hasilnya kembali generik. Dan prompt pertama cuma titik awal, bukan titik akhir.</div>
+  </div>
+</main>
+
+<footer>AIpreneur · Freddie Kashawan</footer>
+
+</body>
+</html>

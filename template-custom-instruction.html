@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Template Custom Instruction — AIpreneur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">AIpreneur <small>/ resource hub</small></a>
+  <nav class="nav">
+    <a href="index.html">Mulai</a>
+    <a href="transkrip-panduan-claude.html">Panduan Claude</a>
+    <a href="gcao-framework.html">Framework GCAO</a>
+    <a href="template-custom-instruction.html" aria-current="page">Template Instruksi</a>
+  </nav>
+</header>
+
+<main>
+  <p class="eyebrow">03 · Template Siap Isi</p>
+  <h1>Template Custom Instruction</h1>
+  <p class="hint">Isi tiap kolom, lalu salin hasilnya ke pengaturan Custom Instruction di Claude.</p>
+
+  <form id="tpl">
+
+    <div class="field-block">
+      <h3>Identitas</h3>
+      <div class="field"><label for="nama">Nama lengkap</label>
+        <input class="fill" id="nama" placeholder="nama lengkap"></div>
+      <div class="field"><label for="usia">Usia</label>
+        <input class="fill" id="usia" placeholder="usia"></div>
+      <div class="field"><label for="profesi">Profesi / peran utama</label>
+        <input class="fill" id="profesi" placeholder="profesi / peran utama"></div>
+      <div class="field"><label for="bisnis">Bisnis / brand / proyek yang dikelola</label>
+        <input class="fill" id="bisnis" placeholder="bisnis / brand / proyek"></div>
+      <div class="field"><label for="lokasi">Berbasis di</label>
+        <input class="fill" id="lokasi" placeholder="kota / negara"></div>
+      <div class="field"><label for="positioning">Positioning utama (satu kalimat)</label>
+        <textarea class="fill" id="positioning" rows="2" placeholder="satu kalimat yang mendeskripsikan lo secara unik"></textarea></div>
+    </div>
+
+    <div class="field-block">
+      <h3>Gaya Komunikasi</h3>
+      <div class="field"><label for="bahasa">Bahasa default</label>
+        <input class="fill" id="bahasa" placeholder="misal: Bahasa Indonesia santai"></div>
+      <div class="field"><label for="tone">Tone &amp; style yang diinginkan</label>
+        <textarea class="fill" id="tone" rows="2" placeholder="contoh: casual tapi tajam, formal, dll"></textarea></div>
+      <div class="field"><label for="hindari-buka">Jangan mulai respons dengan</label>
+        <input class="fill" id="hindari-buka" placeholder="kata / frasa yang tidak diinginkan"></div>
+      <div class="field"><label for="format-khusus">Aturan format untuk konten spesifik</label>
+        <textarea class="fill" id="format-khusus" rows="2" placeholder="misal: untuk script Reels — aturan format atau struktur"></textarea></div>
+      <div class="field"><label for="prioritas">Urutan prioritas</label>
+        <input class="fill" id="prioritas" placeholder="contoh: kejelasan dulu, baru persuasi, baru gaya"></div>
+    </div>
+
+    <div class="field-block">
+      <h3>Tujuan &amp; Fokus Saat Ini</h3>
+      <div class="field"><label>Tujuan utama (1–5)</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="tujuan 1">
+          <input class="fill" placeholder="tujuan 2">
+          <input class="fill" placeholder="tujuan 3">
+          <input class="fill" placeholder="tujuan 4">
+          <input class="fill" placeholder="tujuan 5">
+        </div>
+      </div>
+      <div class="field"><label for="pesan-inti">Pesan inti yang harus terjaga di semua output</label>
+        <textarea class="fill" id="pesan-inti" rows="2" placeholder="satu kalimat positioning atau filosofi utama lo"></textarea></div>
+      <div class="field"><label>Kriteria filter rekomendasi</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="kriteria 1">
+          <input class="fill" placeholder="kriteria 2">
+          <input class="fill" placeholder="kriteria 3">
+        </div>
+      </div>
+      <p class="hint">Kalau ide tidak menyentuh salah satu kriteria di atas, skip.</p>
+    </div>
+
+    <div class="field-block">
+      <h3>Jadwal &amp; Kebiasaan Kerja</h3>
+      <div class="field"><label>Ritme harian</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="Pagi — fokus di jam pagi">
+          <input class="fill" placeholder="Siang — fokus di jam siang">
+          <input class="fill" placeholder="Sore/Malam — fokus di jam sore/malam">
+        </div>
+      </div>
+      <div class="field"><label>Ritme mingguan</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="Senin — fokus hari Senin">
+          <input class="fill" placeholder="Selasa — fokus hari Selasa">
+          <input class="fill" placeholder="Rabu — fokus hari Rabu">
+          <input class="fill" placeholder="Kamis — fokus hari Kamis">
+          <input class="fill" placeholder="Jumat — fokus hari Jumat">
+        </div>
+      </div>
+      <div class="field"><label>Non-negotiable yang harus diingat</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="kebiasaan / aturan kerja 1">
+          <input class="fill" placeholder="kebiasaan / aturan kerja 2">
+          <input class="fill" placeholder="kebiasaan / aturan kerja 3">
+        </div>
+      </div>
+    </div>
+
+    <div class="field-block">
+      <h3>Hal yang Harus Dihindari</h3>
+      <div class="field"><label>Jangan lakukan ini dalam semua respons</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="larangan 1">
+          <input class="fill" placeholder="larangan 2">
+          <input class="fill" placeholder="larangan 3">
+          <input class="fill" placeholder="larangan 4">
+          <input class="fill" placeholder="larangan 5">
+        </div>
+      </div>
+      <div class="field"><label>Framing benar vs salah</label>
+        <div class="list-fill">
+          <input class="fill" placeholder="framing benar, bukan framing salah">
+          <input class="fill" placeholder="framing benar, bukan framing salah">
+          <input class="fill" placeholder="framing benar, bukan framing salah">
+        </div>
+      </div>
+    </div>
+
+  </form>
+
+  <div class="toolbar">
+    <button class="btn primary" type="button" onclick="copyResult()">Salin sebagai teks</button>
+    <button class="btn" type="button" onclick="printPage()">Cetak / simpan PDF</button>
+  </div>
+  <p class="hint" id="copy-status" aria-live="polite">&nbsp;</p>
+
+</main>
+
+<footer>AIpreneur · Freddie Kashawan — template ini disimpan di browser saja, tidak dikirim ke server mana pun.</footer>
+
+<script>
+function printPage(){ window.print(); }
+
+function buildText(){
+  const v = id => (document.getElementById(id)?.value || '').trim();
+  const listVals = block => Array.from(block.querySelectorAll('.fill'))
+    .map(el => el.value.trim()).filter(Boolean);
+
+  const blocks = document.querySelectorAll('.field-block');
+  let out = 'CUSTOM INSTRUCTION — CLAUDE\n\n';
+
+  out += '## IDENTITAS\n';
+  out += `Nama: ${v('nama')}\n`;
+  out += `Usia: ${v('usia')}\n`;
+  out += `Profesi: ${v('profesi')}\n`;
+  out += `Mengelola: ${v('bisnis')}\n`;
+  out += `Berbasis di: ${v('lokasi')}\n`;
+  out += `Positioning: ${v('positioning')}\n\n`;
+
+  out += '## GAYA KOMUNIKASI\n';
+  out += `Bahasa default: ${v('bahasa')}\n`;
+  out += `Tone & style: ${v('tone')}\n`;
+  out += `Jangan mulai respons dengan: ${v('hindari-buka')}\n`;
+  out += `Aturan format khusus: ${v('format-khusus')}\n`;
+  out += `Prioritas: ${v('prioritas')}\n\n`;
+
+  const tujuanBlock = blocks[2];
+  out += '## TUJUAN & FOKUS\n';
+  listVals(tujuanBlock.querySelector('.list-fill')).forEach((t,i)=> out += `${i+1}. ${t}\n`);
+  out += `Pesan inti: ${v('pesan-inti')}\n`;
+  const kriteriaList = tujuanBlock.querySelectorAll('.list-fill')[1];
+  out += 'Filter rekomendasi:\n';
+  listVals(kriteriaList).forEach(k => out += `- ${k}\n`);
+  out += '\n';
+
+  const jadwalBlock = blocks[3];
+  const [harian, mingguan, nonneg] = jadwalBlock.querySelectorAll('.list-fill');
+  out += '## JADWAL & KEBIASAAN KERJA\nRitme harian:\n';
+  listVals(harian).forEach(x => out += `- ${x}\n`);
+  out += 'Ritme mingguan:\n';
+  listVals(mingguan).forEach(x => out += `- ${x}\n`);
+  out += 'Non-negotiable:\n';
+  listVals(nonneg).forEach(x => out += `- ${x}\n`);
+  out += '\n';
+
+  const hindariBlock = blocks[4];
+  const [larangan, framing] = hindariBlock.querySelectorAll('.list-fill');
+  out += '## HAL YANG HARUS DIHINDARI\n';
+  listVals(larangan).forEach(x => out += `- ${x}\n`);
+  out += 'Framing benar vs salah:\n';
+  listVals(framing).forEach(x => out += `- ${x}\n`);
+
+  return out;
+}
+
+function copyResult(){
+  const text = buildText();
+  navigator.clipboard.writeText(text).then(()=>{
+    document.getElementById('copy-status').textContent = 'Tersalin — tinggal paste ke pengaturan Custom Instruction di Claude.';
+  }).catch(()=>{
+    document.getElementById('copy-status').textContent = 'Gagal menyalin otomatis — pilih dan salin manual dari isian di atas.';
+  });
+}
+</script>
+
+</body>
+</html>
